@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЛазерЁ12 — студия лазерной эпиляции и депиляции в Йошкар-Оле</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "ЛазерЁ12",
+        "telephone": "+7-902-103-11-11",
+        "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ленинский пр-т, д. 6, каб. 11 (ТЦ «O'fresh», 2 этаж)",
+        "addressLocality": "Йошкар-Ола",
+        "addressCountry": "RU"
+        },
+        "openingHours": "Mo-Sa 10:00-19:00",
+        "sameAs": [
+            "https://vk.ru/lazer_yoshkarola"
+        ]
+    }
+    </script>
+    <meta name="description" content="Лазерная эпиляция и восковая депиляция в Йошкар-Оле. Ленинский пр-т, 6, каб. 11 (ТЦ O'fresh). Удобные комплексы и онлайн-запись." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@400;500;600&family=Tangerine:wght@400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Шапка -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__main">Laser Yo12</span>
+                <span class="logo__sub">бьюти-студия</span>
+            </a>
+            <nav class="nav">
+                <a href="#services">УСЛУГИ</a>
+                <a href="#pricing">ПРАЙС</a>
+                <a href="#reviews">ОТЗЫВЫ</a>
+                <a href="#contacts">КОНТАКТЫ</a>
+            </nav>
+        </div>
+    </header>
+
+<!-- Первый экран -->
+      <section class="hero">
+        <img src="images/main_pic.png" alt="Процедура лазерной эпиляции в студии ЛазерЁ12" class="hero__bg" />
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 class="hero-anim hero-anim--1">Откажитесь от бритвы<br>и вросших волос!</h1>
+                <p class="hero__lead hero-anim hero-anim--2">Пройдите курс лазерной эпиляции</p>
+                <div class="hero__offer hero-anim hero-anim--3">
+                    <p class="hero__offer-title">Две любые зоны</p>
+                    <a href="https://dikidi.net/2157236" target="_blank" rel="noopener" class="btn btn--primary">ЗА 1000 ₽*</a>
+                    <p class="hero__note">*скидка действует при первом посещении</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Акции -->
+    <section class="promo section">
+        <div class="container">
+        <h2 class="section__title">АКЦИИ</h2>
+            <div class="slider" id="promoSlider">
+                <div class="slider__track">
+                    <div class="slider__slide is-active" data-index="0">
+                        <img src="images/banner1.png" alt="Приведи подругу и получи скидку 20%" class="promo-banner" />
+                    </div>
+                    <div class="slider__slide" data-index="1">
+                        <img src="images/banner2.png" alt="Дарим одну процедуру бесплатно" class="promo-banner" />
+                    </div>
+                    <div class="slider__slide" data-index="2">
+                        <img src="images/banner3.png" alt="Скидка -10% при оформлении первого комплекса" class="promo-banner" />
+                    </div>
+                </div>
+                <button class="slider__arrow slider__arrow--prev" aria-label="Предыдущая акция">&#8249;</button>
+                <button class="slider__arrow slider__arrow--next" aria-label="Следующая акция">&#8250;</button>
+                <div class="slider__dots" id="sliderDots">
+                    <button class="slider__dot is-active" data-slide="0" aria-label="Акция 1"></button>
+                    <button class="slider__dot" data-slide="1" aria-label="Акция 2"></button>
+                    <button class="slider__dot" data-slide="2" aria-label="Акция 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Услуги -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2 class="section__title">УСЛУГИ</h2>
+
+            <article class="service-card">
+                <div class="service-card__media">
+                    <img src="images/laser.jpg" alt="Лазерная эпиляция" class="service-card__img" />
+                </div>
+                <div class="service-card__body reveal-on-scroll">
+                    <h3>Лазерная эпиляция</h3>
+                    <p>Безопасное и безболезненное избавление от нежелательных волос с долговременным результатом. Современное оборудование позволяет бережно работать с любым типом кожи, обеспечивая гладкую кожу уже после первых процедур.</p>
+                </div>
+            </article>
+
+            <article class="service-card service-card--reverse">
+                <div class="service-card__media">
+                    <img src="images/wax.jpg" alt="Восковая эпиляция" class="service-card__img" />
+                </div>
+                <div class="service-card__body reveal-on-scroll">
+                    <h3>Восковая эпиляция</h3>
+                    <p>Классический и быстрый способ добиться бархатистой кожи на несколько недель. Используем гипоаллергенные премиум-воски, которые минимизируют дискомфорт и ухаживают за кожей во время процедуры.</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="service-card__media">
+                    <img src="images/lashes.jpg" alt="Оформление бровей и ресниц" class="service-card__img" />
+                </div>
+                <div class="service-card__body reveal-on-scroll">
+                    <h3>Оформление бровей и ресниц</h3>
+                    <p>Подчёркиваем вашу природную красоту: создаём аккуратную форму и стойкий цвет бровей, а ресницам придаём естественный изгиб, объём и питание кератином.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+<!-- Прайс -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <h2 class="section__title section__title--light">ПРАЙС</h2>
+
+            <div class="tabs" role="tablist">
+                <button class="tab is-active" data-category="laser" role="tab" aria-selected="true">Лазерная депиляция (жен)</button>
+                <button class="tab" data-category="wax" role="tab" aria-selected="false">Восковая депиляция (жен)</button>
+                <button class="tab" data-category="complex" role="tab" aria-selected="false">Комплексы</button>
+                <button class="tab" data-category="brows" role="tab" aria-selected="false">Брови и ресницы</button>
+            </div>
+
+            <div class="price-list" id="priceList"></div>
+        </div>
+    </section>
+
+<!-- Отзывы -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <h2 class="section__title">ОТЗЫВЫ</h2>
+            <div class="reviews__grid">
+                <article class="review-card">
+                    <h3 class="review-card__name">Алина</h3>
+                    <span class="review-card__divider" aria-hidden="true"></span>
+                    <p class="review-card__text reveal-review">Долго решалась на лазер и переживала за болевые ощущения, но здесь всё прошло максимально комфортно. Результат заметила уже после первого визита. Очень уютная студия, обязательно пройду весь курс!</p>
+                </article>
+                <article class="review-card">
+                    <h3 class="review-card__name">Екатерина</h3>
+                    <span class="review-card__divider" aria-hidden="true"></span>
+                    <p class="review-card__text reveal-review">Делала здесь комплекс: ламинирование ресниц и оформление бровей. Мастер сразу поняла, что я хочу максимально естественный эффект без слишком яркого окрашивания. Брови выглядят аккуратно и держат форму.</p>
+                </article>
+                <article class="review-card">
+                    <h3 class="review-card__name">Мария</h3>
+                    <span class="review-card__divider" aria-hidden="true"></span>
+                    <p class="review-card__text reveal-review">Хожу в студию на восковую эпиляцию уже полгода. Очень нравится подход мастера. После процедуры нет сильного раздражения, даже на чувствительной коже. Отдельный плюс за идеальную чистоту и приятную атмосферу.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+<!-- Контакты и карта -->
+    <footer class="contacts" id="contacts">
+        <div class="container contacts__inner">
+            <div class="contacts__info">
+                <h2 class="contacts__title">КАК НАС НАЙТИ:</h2>
+                <p>Адрес: г. Йошкар-Ола, Ленинский пр-т, 6, каб. 11<br>ТЦ «O'fresh», 2 этаж</p>
+                <p>ПН–СБ: 10:00 – 19:00</p>
+                <p><a href="tel:+79021031111" class="contacts__phone">+7 (902) 103-11-11</a></p>
+                <a href="https://vk.ru/lazer_yoshkarola" target="_blank" rel="noopener" class="btn btn--outline">Мы во ВКонтакте</a>
+            </div>
+            <div class="contacts__map">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?text=%D0%99%D0%BE%D1%88%D0%BA%D0%B0%D1%80-%D0%9E%D0%BB%D0%B0%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%206&z=16"
+                    width="100%"
+                    height="100%"
+                    frameborder="0"
+                    allowfullscreen="true"
+                    title="Карта: ЛазерЁ12, г. Йошкар-Ола, Ленинский пр-т, 6">
+                </iframe>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+      <!-- Нижняя панель (повтор шапки) -->
+  <div class="footer-bar">
+    <div class="container footer-bar__inner">
+      <a href="#" class="logo">
+        <span class="logo__main">Laser Yo12</span>
+        <span class="logo__sub">бьюти-студия</span>
+      </a>
+      <nav class="nav">
+        <a href="#services">УСЛУГИ</a>
+        <a href="#pricing">ПРАЙС</a>
+        <a href="#reviews">ОТЗЫВЫ</a>
+        <a href="#contacts">КОНТАКТЫ</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Кнопка «Вверх» -->
+<button id="scrollTopBtn" class="scroll-top" aria-label="Наверх">&#8593;</button>
+
+</body>
+</html>

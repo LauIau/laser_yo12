@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://LauIau.github.io/lazer-yo12/sitemap.xml
+
